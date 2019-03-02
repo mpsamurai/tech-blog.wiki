@@ -5,6 +5,7 @@
 
 ```
 $ git clone リポジトリ
+$ git checkout teraoka
 $ cd tech_blog
 $ virtualenv venv
 $ source venv/bin/activate
@@ -22,3 +23,4 @@ AWS-SESのサンドボックスに登録済みのメールアドレスのみに�
 from_email = "test@verification-domain.com"  
 決まり次第、変更予定  
   
+URL：http://127.0.0.1:8000
